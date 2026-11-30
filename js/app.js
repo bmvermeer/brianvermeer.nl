@@ -63,7 +63,7 @@
   // ROUTING - Hash-based SPA navigation
   // ==========================================================================
 
-  const PAGES = ["home", "blog", "publications", "videos", "speaking"];
+  const PAGES = ["home", "blog", "publications", "videos", "speaking", "booking"];
 
   function navigateTo(pageId) {
     if (!PAGES.includes(pageId) && pageId !== "about") pageId = "home";

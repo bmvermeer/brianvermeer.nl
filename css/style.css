@@ -1101,3 +1101,9 @@ h1, h2, h3, h4 {
 /* Several talks at one conference share a card */
 .talk-row + .talk-row { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border-subtle); }
 .talk-header .talk-location { font-size: var(--fs-sm); }
+
+/* Booking page */
+.booking-grid { grid-template-columns: 1fr; }
+.booking-list { list-style: disc; padding-left: 20px; color: var(--text-secondary); }
+.booking-list li { margin-bottom: 10px; }
+.card-excerpt a { color: inherit; text-decoration: underline; }
