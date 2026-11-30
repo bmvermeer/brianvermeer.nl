@@ -1,0 +1,763 @@
+[
+  {
+    "title": "Protestware by open source maintainer to hinder agentic coding: The jqwik 1.10.0 Prompt Injection",
+    "date": "2 June 2026",
+    "url": "https://snyk.io/blog/protestware-open-source-maintainer-qwik-1-10-0-prompt-injection/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Malicious node-ipc versions published to npm in suspected maintainer account compromise",
+    "date": "15 May 2026",
+    "url": "https://snyk.io/blog/malicious-node-ipc-versions-published-npm/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Don't Panic: The Thymeleaf Template Injection That Only Hurts If You Let It (CVE-2026-40478)",
+    "date": "29 April 2026",
+    "url": "https://snyk.io/blog/thymeleaf-injection/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Building Safer AI Agents with Structured Outputs",
+    "date": "18 February 2026",
+    "url": "https://snyk.io/articles/building-safer-ai-agents-structured-outputs/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Catch Vulnerabilities Early: Your Snyk MCP Cheat Sheet",
+    "date": "17 December 2025",
+    "url": "https://snyk.io/articles/snyk-mcp-cheat-sheet/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "SHA1-Hulud, npm supply chain incident",
+    "date": "24 November 2025",
+    "url": "https://snyk.io/blog/sha1-hulud-npm-supply-chain-incident/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "How chat memory manipulation can ruin your AI system",
+    "date": "14 August 2025",
+    "url": "https://snyk.io/articles/chat-memory-manipulation-ai/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Understanding Prompt Injection: Techniques, Challenges, and Risks",
+    "date": "27 May 2025",
+    "url": "https://snyk.io/articles/understanding-prompt-injection-techniques-challenges-and-risks/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Ensuring Safe and Reliable AI Interactions with LLM Guardrails",
+    "date": "5 May 2025",
+    "url": "https://snyk.io/articles/ensuring-safe-and-reliable-ai-interactions-with-llm-guardrails/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "What is RAG, and How to Secure It",
+    "date": "22 April 2025",
+    "url": "https://snyk.io/articles/what-is-rag-and-how-to-secure-it/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Creating SBOMs with the Snyk CLI",
+    "date": "5 February 2025",
+    "url": "https://snyk.io/blog/creating-sboms-snyk-cli/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "The persistent threat: Why major vulnerabilities like Log4Shell and Spring4Shell remain significant",
+    "date": "29 August 2024",
+    "url": "https://snyk.io/blog/log4shell-spring4shell-threat/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Four easy ways to analyze your Java and Kotlin code",
+    "date": "13 August 2024",
+    "url": "https://snyk.io/blog/analyze-java-kotlin-code/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Preventing SQL injection in C# with Entity Framework",
+    "date": "30 July 2024",
+    "url": "https://snyk.io/blog/preventing-sql-injection-entity-framework/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "10 GitHub Security Best Practices",
+    "date": "5 February 2024",
+    "url": "https://snyk.io/blog/ten-git-hub-security-best-practices/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Developer-First Security: How Dev-Friendly AppSec Boosts Security",
+    "date": "23 January 2024",
+    "url": "https://snyk.io/articles/developer-first-security/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Mastering Symmetric Encryption in Java: A Practical Guide for Developers",
+    "date": "13 December 2023",
+    "url": "https://dev.to/brianverm/mastering-symmetric-encryption-in-java-a-practical-guide-for-developers-5671"
+  },
+  {
+    "title": "Handling security vulnerabilities in Spring Boot",
+    "date": "29 November 2023",
+    "url": "https://snyk.io/blog/security-vulnerabilities-spring-boot/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Using JLink to create smaller Docker images for your Spring Boot Java application",
+    "date": "22 September 2023",
+    "url": "https://dev.to/brianverm/using-jlink-to-create-smaller-docker-images-for-your-spring-boot-java-application-l7i"
+  },
+  {
+    "title": "SnakeYaml 2.0: Solving the unsafe deserialization vulnerability",
+    "date": "21 June 2023",
+    "url": "https://snyk.io/blog/snakeyaml-unsafe-deserialization-vulnerability/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Preventing Cross-Site Scripting (XSS) in Java applications with Snyk Code",
+    "date": "25 April 2023",
+    "url": "https://snyk.io/blog/preventing-xss-snyk-code/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Data leak in the Netherlands: What developers should learn from this",
+    "date": "3 April 2023",
+    "url": "https://dev.to/snyk/data-leak-in-the-netherlands-what-developers-should-learn-from-this-431c"
+  },
+  {
+    "title": "Mitigating path traversal vulns in Java with Snyk Code",
+    "date": "6 March 2023",
+    "url": "https://snyk.io/blog/mitigating-path-traversal-java-snyk-code/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Exploring the Spring Security authorization bypass (CVE-2022-31692)",
+    "date": "15 December 2022",
+    "url": "https://snyk.io/blog/spring-security-authorization-bypass-cve-2022-31692/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Unsafe deserialization vulnerability in SnakeYaml (CVE-2022-1471)",
+    "date": "13 December 2022",
+    "url": "https://snyk.io/blog/unsafe-deserialization-snakeyaml-java-cve-2022-1471/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "How to create SBOMs in Java with Maven and Gradle",
+    "date": "31 October 2022",
+    "url": "https://snyk.io/blog/create-sboms-java-maven-gradle/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Reviewing CVE-2022-42889: The arbitrary code execution vulnerability in Apache Commons Text",
+    "date": "18 October 2022",
+    "url": "https://snyk.io/blog/reviewing-cve-2022-42889-in-apache-commons-text/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "How to use Java DTOs to stay secure",
+    "date": "11 October 2022",
+    "url": "https://snyk.io/blog/how-to-use-java-dtos/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Best practices for managing Java dependencies",
+    "date": "26 August 2022",
+    "url": "https://snyk.io/blog/best-practices-for-managing-java-dependencies/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "10 best practices to build a Java container with Docker",
+    "date": "24 August 2022",
+    "url": "https://snyk.io/blog/best-practices-to-build-java-containers-with-docker/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Controlling your server with a reverse shell attack",
+    "date": "10 August 2022",
+    "url": "https://snyk.io/blog/reverse-shell-attack/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Exploring CVE-2022-33980: the Apache Commons configuration RCE vulnerability",
+    "date": "8 July 2022",
+    "url": "https://snyk.io/blog/cve-2022-33980-apache-commons-configuration-rce-vulnerability/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Deserialization exploits in Java: why should I care?",
+    "date": "5 July 2022",
+    "url": "https://dev.to/brianverm/deserialization-exploits-in-java-why-should-i-care-doc"
+  },
+  {
+    "title": "Building a secure CI/CD pipeline with GitHub Actions for your Java Application",
+    "date": "27 June 2022",
+    "url": "https://snyk.io/blog/building-a-secure-pipeline-with-github-actions/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Spring4Shell extends to Glassfish and Payara: same vulnerability, new exploit",
+    "date": "8 April 2022",
+    "url": "https://snyk.io/blog/spring4shell-rce-vulnerability-glassfish-payara/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Spring4Shell: The zero-day RCE in the Spring Framework explained",
+    "date": "31 March 2022",
+    "url": "https://snyk.io/blog/spring4shell-zero-day-rce-spring-framework-explained/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "How to do password hashing in Java applications the right way!",
+    "date": "24 March 2022",
+    "url": "https://snyk.io/blog/password-hashing-java-applications/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Win free swag by fixing security vulnerabilities",
+    "date": "18 February 2022",
+    "url": "https://dev.to/snyk/win-free-swag-by-fixing-security-vulnerabilities-4518"
+  },
+  {
+    "title": "New years resolution: Don't show my security tokens when hacking my demo application on stage",
+    "date": "12 January 2022",
+    "url": "https://snyk.io/blog/dont-show-security-tokens-on-stage/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Java JSON deserialization problems with the Jackson ObjectMapper",
+    "date": "4 January 2022",
+    "url": "https://dev.to/brianverm/java-json-deserialization-problems-with-the-jackson-objectmapper-fo2"
+  },
+  {
+    "title": "Log4j vulnerability explained: Prevent Log4Shell RCE by updating to version 2.17.1",
+    "date": "10 December 2021",
+    "url": "https://snyk.io/blog/log4j-rce-log4shell-vulnerability-cve-2021-44228/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "New Java 17 features for improved security and serialization",
+    "date": "23 November 2021",
+    "url": "https://dev.to/brianverm/new-java-17-features-for-improved-security-and-serialization-5h3f"
+  },
+  {
+    "title": "Security Horror Story: Accidentally exposing PII data",
+    "date": "24 October 2021",
+    "url": "https://snyk.io/blog/security-horror-story-accidentally-exposing-pii-data/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Security in geding bij infrastructure-as-code",
+    "date": "24 August 2021",
+    "url": "https://www.computable.nl/artikel/opinie/security/7234118/1509029/security-in-geding-bij-infrastructure-as-code.html"
+  },
+  {
+    "title": "How Snyk Social Trends help you fix essential security vulnerabilities",
+    "date": "18 August 2021",
+    "url": "https://snyk.io/blog/snyk-social-trends-fix-security-vulnerabilities/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Why you should upgrade to Maven version 3.8.1",
+    "date": "19 July 2021",
+    "url": "https://snyk.io/blog/why-you-should-upgrade-to-maven-version-3-8-1/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Devoxx4Kids: Empowering young Java developers and creating future industry stars",
+    "date": "15 July 2021",
+    "url": "https://snyk.io/blog/devoxx4kids-empowering-young-java-developers-and-creating-future-industry-stars/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Getting started with Snyk for secure Java development",
+    "date": "23 June 2021",
+    "url": "https://snyk.io/blog/snyk-for-secure-java-development/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "JVM Ecosystem Report 2021",
+    "date": "21 June 2021",
+    "url": "https://dev.to/brianverm/jvm-ecosystem-report-2021-3hp"
+  },
+  {
+    "title": "Zo leg je fundament van productieve devsecops-cultuur",
+    "date": "28 April 2021",
+    "url": "https://www.computable.nl/artikel/blogs/development/7174027/5260614/zo-leg-je-fundament-van-productieve-devsecops-cultuur.html"
+  },
+  {
+    "title": "Snyk Maven plugin: Integrated security vulnerability scanning for developers",
+    "date": "20 April 2021",
+    "url": "https://snyk.io/blog/snyk-maven-plugin-integrated-security-vulnerability-scanning-for-developers/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Preventing YAML parsing issues in Java",
+    "date": "8 April 2021",
+    "url": "https://dev.to/brianverm/preventing-yaml-parsing-issues-in-java-33l0"
+  },
+  {
+    "title": "How to fix Java security issues while coding in IntelliJ IDEA",
+    "date": "8 April 2021",
+    "url": "https://snyk.io/blog/how-to-fix-java-security-issues-while-coding-in-intellij-idea/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "SQL injection cheat sheet",
+    "date": "6 April 2021",
+    "url": "https://dev.to/brianverm/sql-injection-cheat-sheet-411d"
+  },
+  {
+    "title": "Solving Java security issues in my Spring MVC application",
+    "date": "15 March 2021",
+    "url": "https://snyk.io/blog/java-code-analysis-solving-java-security-issues-in-spring-mvc-app/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Java configuration: how to prevent security misconfigurations",
+    "date": "26 February 2021",
+    "url": "https://snyk.io/blog/java-configuration-prevent-security-misconfigurations/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Java ecosystem survey 2021: We need your input",
+    "date": "19 February 2021",
+    "url": "https://dev.to/brianverm/java-ecosystem-survey-2021-we-need-your-input-51bn"
+  },
+  {
+    "title": "Identify, prioritize, and fix vulnerabilities with Reachable Vulnerabilities for GitHub",
+    "date": "28 January 2021",
+    "url": "https://snyk.io/blog/identify-security-vulnerabilities-with-reachable-vulnerabilities-for-github/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Java XML External Entity Injection - Explained and Solved",
+    "date": "12 January 2021",
+    "url": "https://dev.to/brianverm/java-xml-external-entity-injection-explained-and-solved-3h73"
+  },
+  {
+    "title": "Git checkout remote branch: how it works and when to use it",
+    "date": "23 December 2020",
+    "url": "https://dev.to/brianverm/git-checkout-remote-branch-how-it-works-and-when-to-use-it-ghi"
+  },
+  {
+    "title": "Serialization and deserialization in Java: explaining the Java deserialize vulnerability",
+    "date": "18 December 2020",
+    "url": "https://snyk.io/blog/serialization-and-deserialization-in-java/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "[Podcast] Barcoding podcast - Episode 13: Security",
+    "date": "4 December 2020",
+    "url": "https://dev.to/brianverm/podcast-barcoding-podcast-episode-13-security-k0p"
+  },
+  {
+    "title": "Snyk CLI cheat sheet",
+    "date": "26 November 2020",
+    "url": "https://snyk.io/blog/snyk-cli-cheat-sheet/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Java logging: what should you log and what not?",
+    "date": "11 November 2020",
+    "url": "https://snyk.io/blog/java-logging-what-should-you-log-and-what-not/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "[Video] Security scanning within Gradle",
+    "date": "5 November 2020",
+    "url": "https://dev.to/snyk/video-security-scanning-within-gradle-45dj"
+  },
+  {
+    "title": "JHipster security scanning",
+    "date": "29 October 2020",
+    "url": "https://dev.to/brianverm/jhipster-security-scanning-19j4"
+  },
+  {
+    "title": "Gradle dependencies: scanning with new Snyk Gradle plugin",
+    "date": "23 October 2020",
+    "url": "https://snyk.io/blog/gradle-plugin-by-snyk-gradle-dependencies-scanning/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Fixing vulnerabilities in Maven projects",
+    "date": "29 September 2020",
+    "url": "https://dev.to/brianverm/fixing-vulnerabilities-in-maven-projects-2686"
+  },
+  {
+    "title": "Exception Handling in Java Streams",
+    "date": "11 September 2020",
+    "url": "https://dev.to/brianverm/exception-handling-in-java-streams-2mjh"
+  },
+  {
+    "title": "5 tips to improve your Docker security",
+    "date": "2 September 2020",
+    "url": "https://dev.to/brianverm/5-tips-to-improve-your-docker-security-4i49"
+  },
+  {
+    "title": "How 4 lines of Java code end up in 518772 lines in production",
+    "date": "24 August 2020",
+    "url": "https://dev.to/brianverm/how-4-lines-of-java-code-end-up-in-518772-lines-in-production-h7o"
+  },
+  {
+    "title": "Secure code review: Bonus - Who reviews the code?",
+    "date": "18 August 2020",
+    "url": "https://dev.to/brianverm/secure-code-review-bonus-who-reviews-the-code-3096"
+  },
+  {
+    "title": "Secure code review: Part 8 - Statically testing",
+    "date": "17 August 2020",
+    "url": "https://dev.to/brianverm/secure-code-review-part-8-statically-testing-32la"
+  },
+  {
+    "title": "Secure code review: Part 7 - Well-known attacks",
+    "date": "16 August 2020",
+    "url": "https://dev.to/brianverm/secure-code-review-part-7-well-known-attacks-2ai9"
+  },
+  {
+    "title": "Secure code review: Part 6 - Handling sensitive data",
+    "date": "15 August 2020",
+    "url": "https://dev.to/brianverm/secure-code-review-part-6-handling-sensitive-data-d6d"
+  },
+  {
+    "title": "Secure code review: Part 5 - Least privilege principle",
+    "date": "14 August 2020",
+    "url": "https://dev.to/brianverm/secure-code-review-part-5-least-privilege-principle-3nk8"
+  },
+  {
+    "title": "Secure code review: Part 4 - Enforce secure authentication",
+    "date": "13 August 2020",
+    "url": "https://dev.to/brianverm/secure-code-review-part-4-enforce-secure-authentication-2dnb"
+  },
+  {
+    "title": "Secure code review: Part 3 - Test for vulnerabilities introduced by dependencies",
+    "date": "12 August 2020",
+    "url": "https://dev.to/brianverm/secure-code-review-part-3-test-for-vulnerabilities-introduced-by-dependencies-2pp7"
+  },
+  {
+    "title": "Secure code review: Part 2 - Never store secrets as code",
+    "date": "11 August 2020",
+    "url": "https://dev.to/brianverm/secure-code-review-part-2-never-store-secrets-as-code-30pb"
+  },
+  {
+    "title": "Secure code review: Part 1 - Sanitize and validate all input",
+    "date": "10 August 2020",
+    "url": "https://dev.to/brianverm/secure-code-review-part-1-sanitize-and-validate-all-input-2b3b"
+  },
+  {
+    "title": "Instant security information with the Snyk security badge",
+    "date": "4 August 2020",
+    "url": "https://snyk.io/blog/instant-security-information-with-the-snyk-security-badge/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Live Vulnerability spotting in VSCode",
+    "date": "24 July 2020",
+    "url": "https://dev.to/brianverm/live-vulnerability-spotting-in-vscode-4jh3"
+  },
+  {
+    "title": "Live Exploiting Your Open Source Dependencies with Brian Vermeer",
+    "date": "23 July 2020",
+    "url": "https://dev.to/brianverm/live-exploiting-your-open-source-dependencies-with-brian-vermeer-3g"
+  },
+  {
+    "title": "Discover package vulnerabilities with the Snyk integration for JSDelivr",
+    "date": "8 June 2020",
+    "url": "https://snyk.io/blog/discover-package-vulnerabilities-with-snyk-jsdelivr-integration/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Java turns 25: aging like fine wine or more like milk?",
+    "date": "22 May 2020",
+    "url": "https://snyk.io/blog/java-turns-25/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Summing a List of numbers in Java",
+    "date": "8 May 2020",
+    "url": "https://dev.to/brianverm/summing-a-list-of-numbers-in-java-43kl"
+  },
+  {
+    "title": "Vuln Cost: Effortless finding vulnerabilities in npm packages with VS Code",
+    "date": "2 April 2020",
+    "url": "https://snyk.io/blog/vuln-cost-security-scanner-vs-code/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Vulnerable Gradle plugin-publish plugin reveals sensitive information",
+    "date": "31 March 2020",
+    "url": "https://snyk.io/blog/vulnerable-gradle-plugin/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "The perils of configuration security",
+    "date": "16 March 2020",
+    "url": "https://dev.to/devseccon/the-perils-of-configuration-security-5i1"
+  },
+  {
+    "title": "Ghostcat breach affects all Tomcat versions",
+    "date": "25 February 2020",
+    "url": "https://snyk.io/blog/ghostcat-breach-affects-all-tomcat-versions/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "What are your favorite Software Development tools?",
+    "date": "12 February 2020",
+    "url": "https://dev.to/brianverm/what-are-your-favorite-software-development-tools-34n0"
+  },
+  {
+    "title": "JVM Ecosystem Report 2020",
+    "date": "5 February 2020",
+    "url": "https://snyk.io/blog/jvm-ecosystem-report-2020/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "36% of developers switched from Oracle JDK to an alternate OpenJDK distribution, over the last year",
+    "date": "5 February 2020",
+    "url": "https://snyk.io/blog/36-of-developers-switched-from-oracle-jdk-to-an-alternate-openjdk-distribution-over-the-last-year/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "64% of developers report that Java 8 remains the most often used release",
+    "date": "5 February 2020",
+    "url": "https://snyk.io/blog/developers-dont-want-to-leave-java-8-as-64-hold-firm-on-their-preferred-release/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Kotlin overtakes Scala and Clojure, becoming the 2nd most popular language on the JVM ecosystem",
+    "date": "5 February 2020",
+    "url": "https://snyk.io/blog/kotlin-overtakes-scala-and-clojure-to-become-the-2nd-most-popular-language-on-the-jvm/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Spring dominates the Java ecosystem with 60% using it for their main applications",
+    "date": "5 February 2020",
+    "url": "https://snyk.io/blog/spring-dominates-the-java-ecosystem-with-60-using-it-for-their-main-applications/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "IntelliJ IDEA dominates the IDE market with 62% adoption among JVM developers",
+    "date": "5 February 2020",
+    "url": "https://snyk.io/blog/intellij-idea-dominates-the-ide-market-with-62-adoption-among-jvm-developers/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "The cost of a security breach",
+    "date": "22 January 2020",
+    "url": "https://snyk.io/blog/the-cost-of-a-security-breach/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Use strong encryption and hashing algorithms in Java",
+    "date": "24 December 2019",
+    "url": "https://dev.to/brianverm/use-strong-encryption-and-hashing-algorithms-in-java-280h"
+  },
+  {
+    "title": "Avoid Java serialization",
+    "date": "14 December 2019",
+    "url": "https://dev.to/brianverm/avoid-java-serialization-5g0b"
+  },
+  {
+    "title": "Configure your Java XML-parsers to prevent XXE",
+    "date": "12 December 2019",
+    "url": "https://dev.to/brianverm/configure-your-java-xml-parsers-to-prevent-xxe-213c"
+  },
+  {
+    "title": "10 Java security best practices",
+    "date": "21 September 2019",
+    "url": "https://dev.to/brianverm/10-java-security-best-practices-be8"
+  },
+  {
+    "title": "Jackson Deserialization Vulnerability",
+    "date": "26 August 2019",
+    "url": "https://dev.to/brianverm/jackson-deserialization-vulnerability-3bpe"
+  },
+  {
+    "title": "Optional .... what else?",
+    "date": "19 August 2019",
+    "url": "https://dev.to/brianverm/optional-what-else-42p0"
+  },
+  {
+    "title": "10 Eclipse plugins you shouldn't code without",
+    "date": "16 August 2019",
+    "url": "https://dev.to/brianverm/10-eclipse-plugins-you-shouldn-t-code-without-o0c"
+  },
+  {
+    "title": "Fix open source vulnerabilities directly from your Eclipse IDE",
+    "date": "25 July 2019",
+    "url": "https://snyk.io/blog/fix-open-source-vulnerabilities-directly-from-your-eclipse-ide/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Shifting Docker security left",
+    "date": "17 April 2019",
+    "url": "https://snyk.io/blog/shifting-docker-security-left/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "The top two most popular Docker base images each have over 500 vulnerabilities",
+    "date": "17 April 2019",
+    "url": "https://snyk.io/blog/the-top-two-most-popular-docker-base-images-each-have-over-500-vulnerabilities/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "80% of developers are not addressing Docker security",
+    "date": "17 April 2019",
+    "url": "https://snyk.io/blog/80-of-developers-are-not-addressing-docker-security/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Take actions to improve security in your Docker images",
+    "date": "17 April 2019",
+    "url": "https://snyk.io/blog/take-actions-to-improve-security-in-your-docker-images/",
+    "tags": [
+      "Snyk"
+    ]
+  },
+  {
+    "title": "Exception Handling in Java Streams",
+    "date": "21 December 2018",
+    "url": "https://dzone.com/articles/exception-handling-in-java-streams"
+  },
+  {
+    "title": "Optional... What Else?",
+    "date": "January 2018",
+    "url": "https://dzone.com/articles/optionalwhat-else"
+  }
+]

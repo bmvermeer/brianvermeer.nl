@@ -1,0 +1,1195 @@
+[
+  {
+    "event": "Devnexus",
+    "title": "Toxic Flows in MCP Servers and Skills: What Your Agent Blindly Trusts",
+    "location": "Atlanta (USA)",
+    "date": "29 March 2027",
+    "type": "Talk",
+    "range": "29–31 March 2027"
+  },
+  {
+    "event": "DevFest Lyon 2026",
+    "title": "Understanding Prompt Injection - Techniques, Challenges, and Advanced Escalation",
+    "location": "Lyon (France)",
+    "date": "4 December 2026",
+    "type": "Talk"
+  },
+  {
+    "event": "AI Security Summit Copenhagen",
+    "title": "Opening remarks / Toxic flows in skills",
+    "location": "Copenhagen (Denmark)",
+    "date": "25 November 2026",
+    "type": "Opening"
+  },
+  {
+    "event": "AI Security Summit Copenhagen",
+    "title": "Panel Discussion: Securing AI native SDLC",
+    "location": "Copenhagen (Denmark)",
+    "date": "25 November 2026",
+    "type": "Panel"
+  },
+  {
+    "event": "J-Fall",
+    "title": "Understanding Prompt Injection - Techniques, Challenges, and Advanced Escalation",
+    "location": "Ede (Netherlands)",
+    "date": "12 November 2026",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=q0F_8O3A9AY"
+  },
+  {
+    "event": "J-Fall",
+    "title": "Community opening",
+    "location": "Ede (Netherlands)",
+    "date": "12 November 2026",
+    "type": "Opening"
+  },
+  {
+    "event": "Devoxx Morocco",
+    "title": "Understanding Prompt Injection - Techniques, Challenges, and Advanced Escalation (2hr deep dive)",
+    "location": "Casablanca (Morocco)",
+    "date": "4 November 2026",
+    "type": "Talk",
+    "range": "4–5 November 2026"
+  },
+  {
+    "event": "J On The Beach",
+    "title": "Breaching LLM-Powered Applications: Overcoming Security and Privacy Challenges",
+    "location": "Malaga (Spain)",
+    "date": "29 October 2026",
+    "type": "Talk",
+    "range": "29–30 October 2026"
+  },
+  {
+    "event": "jDD",
+    "title": "Understanding Prompt Injection - Techniques, Challenges, and Advanced Escalation",
+    "location": "Krakow (Poland)",
+    "date": "20 October 2026",
+    "type": "Talk",
+    "range": "20–21 October 2026"
+  },
+  {
+    "event": "AI Security Summit SF",
+    "title": "Opening + MC",
+    "location": "San Francisco (USA)",
+    "date": "15 October 2026",
+    "type": "Opening"
+  },
+  {
+    "event": "VibeKode Utrecht",
+    "title": "Understanding Prompt Injection - Techniques, Challenges, and Advanced Escalation",
+    "location": "Utrecht (Netherlands)",
+    "date": "7 October 2026",
+    "type": "Talk"
+  },
+  {
+    "event": "Devoxx Belgium",
+    "title": "AI Security Deep Dive",
+    "location": "Antwerp (Belgium)",
+    "date": "5 October 2026",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=5AaJ3H9fG6M",
+    "range": "5–9 October 2026"
+  },
+  {
+    "event": "Devoxx Belgium",
+    "title": "Toxic Flows in MCP Servers and Skills: What Your Agent Blindly Trusts",
+    "location": "Antwerp (Belgium)",
+    "date": "5 October 2026",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=c4F7Iy3XqaY",
+    "range": "5–9 October 2026"
+  },
+  {
+    "event": "AI Security Night Lisbon - AI Week - Kick Off Edition",
+    "title": "Understanding Prompt Injection Techniques, Challenges, and Advanced Escalation",
+    "location": "Lisbon (Portugal)",
+    "date": "23 September 2026",
+    "type": "Talk"
+  },
+  {
+    "event": "AGNTCon Preday Meetup - Agentic AI in the Wild: Securing What Runs in Production",
+    "title": "AI Security Panel at Meetup",
+    "location": "Amsterdam (Netherlands)",
+    "date": "16 September 2026",
+    "type": "Panel"
+  },
+  {
+    "event": "KCDC 2026",
+    "title": "Understanding Prompt Injection - Techniques, Challenges, and Advanced Escalation",
+    "location": "Kansas City (USA)",
+    "date": "9 September 2026",
+    "type": "Talk",
+    "range": "9–11 September 2026"
+  },
+  {
+    "event": "KCDC 2026",
+    "title": "You Don't Know What You're Shipping (co-talk with Steve Poole)",
+    "location": "Kansas City (USA)",
+    "date": "9 September 2026",
+    "type": "Talk",
+    "range": "9–11 September 2026"
+  },
+  {
+    "event": "JavaZone",
+    "title": "Understanding Prompt Injection - Techniques, Challenges, and Advanced Escalation",
+    "location": "Lillestrøm (Norway)",
+    "date": "2 September 2026",
+    "type": "Talk",
+    "range": "2–3 September 2026"
+  },
+  {
+    "event": "Amsterdam JUG Meetup: Did AI Just Break Software Security Forever?",
+    "title": "Panel Discussion: \"What Can We All Do To Keep Safe & Benefit?\"",
+    "location": "Amsterdam (Netherlands)",
+    "date": "27 August 2026",
+    "type": "Panel"
+  },
+  {
+    "event": "AI Sec Eng Munich",
+    "title": "Breaching LLM-Powered Applications: Overcoming Security and Privacy Challenges",
+    "location": "Munich (Germany)",
+    "date": "2 July 2026",
+    "type": "Talk"
+  },
+  {
+    "event": "DevBCN",
+    "title": "Breaching your LLM-Powered Java Applications",
+    "location": "Barcelona (Spain)",
+    "date": "16 June 2026",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=vuZtVR-YKCM",
+    "range": "16–17 June 2026"
+  },
+  {
+    "event": "J-Spring",
+    "title": "Community opening",
+    "location": "Utrecht (Netherlands)",
+    "date": "4 June 2026",
+    "type": "Opening"
+  },
+  {
+    "event": "DevTalks 2026",
+    "title": "Securing LLM-Powered Applications: Overcoming Security and Privacy Challenges",
+    "location": "Bucharest (Romania)",
+    "date": "3 June 2026",
+    "type": "Talk",
+    "range": "3–4 June 2026"
+  },
+  {
+    "event": "JNation",
+    "title": "Understanding Prompt Injection - Techniques, Challenges, and Advanced Escalation",
+    "location": "Coimbra (Portugal)",
+    "date": "26 May 2026",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=_GmhRdRXm5U",
+    "range": "26–27 May 2026"
+  },
+  {
+    "event": "AI Sec Eng Amsterdam",
+    "title": "Breaching LLM-Powered Applications: Overcoming Security and Privacy Challenges",
+    "location": "Amsterdam (Netherlands)",
+    "date": "19 May 2026",
+    "type": "Talk"
+  },
+  {
+    "event": "AI Security Summit - London",
+    "title": "Leadership track opening",
+    "location": "London (United Kingdom)",
+    "date": "14 May 2026",
+    "type": "Opening"
+  },
+  {
+    "event": "AI Security Summit - London",
+    "title": "Practitioners track opening",
+    "location": "London (United Kingdom)",
+    "date": "14 May 2026",
+    "type": "Opening"
+  },
+  {
+    "event": "AI Security Summit - London",
+    "title": "Panel discussion: securing AI in enterprise",
+    "location": "London (United Kingdom)",
+    "date": "14 May 2026",
+    "type": "Panel"
+  },
+  {
+    "event": "Devoxx UK",
+    "title": "Understanding Prompt Injection - Techniques, Challenges, and Advanced Escalation",
+    "location": "London (United Kingdom)",
+    "date": "6 May 2026",
+    "type": "Talk",
+    "range": "6–7 May 2026"
+  },
+  {
+    "event": "Devoxx UK",
+    "title": "Security Panel",
+    "location": "London (United Kingdom)",
+    "date": "6 May 2026",
+    "type": "Panel",
+    "range": "6–7 May 2026"
+  },
+  {
+    "event": "Voxxed Days Bucharest",
+    "title": "Breaching LLM-Powered Applications: Overcoming Security and Privacy Challenges",
+    "location": "Bucharest (Romania)",
+    "date": "28 April 2026",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=iU0ytnOo6Qw",
+    "range": "28–29 April 2026"
+  },
+  {
+    "event": "Devoxx France 2026",
+    "title": "Understanding Prompt Injection - Techniques, Challenges, and Advanced Escalation",
+    "location": "Paris (France)",
+    "date": "23 April 2026",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=SIfYive6nOA",
+    "range": "22–24 April 2026",
+    "exact": true
+  },
+  {
+    "event": "Devoxx France 2026",
+    "title": "The Hidden Security Hazards in Your Java Stack",
+    "location": "Paris (France)",
+    "date": "23 April 2026",
+    "type": "Talk",
+    "range": "22–24 April 2026",
+    "exact": true
+  },
+  {
+    "event": "JCON Europe 2026",
+    "title": "Don't Get Burned! Secure Coding Essentials to protect your application",
+    "location": "Cologne (Germany)",
+    "date": "20 April 2026",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=ibga8YfznbI",
+    "range": "20–23 April 2026"
+  },
+  {
+    "event": "Spring I/O",
+    "title": "Breaching LLM-Powered Applications: Overcoming Security and Privacy Challenges",
+    "location": "Barcelona (Spain)",
+    "date": "13 April 2026",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=lTlOUU5roVs",
+    "range": "13–15 April 2026"
+  },
+  {
+    "event": "AI Sec Eng London w. Qodo and Tessl",
+    "title": "Panel Discussion",
+    "location": "London (United Kingdom)",
+    "date": "8 April 2026",
+    "type": "Panel"
+  },
+  {
+    "event": "Voxxed Days Amsterdam",
+    "title": "5.5 prompt injection techniques in 15 minutes",
+    "location": "Amsterdam (Netherlands)",
+    "date": "1 April 2026",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=gvRH64-L3BA",
+    "range": "1–2 April 2026"
+  },
+  {
+    "event": "Voxxed Days Zurich",
+    "title": "The Hidden Security Hazards in Your Java Stack",
+    "location": "Zurich (Switzerland)",
+    "date": "24 March 2026",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=LJ_GRwPj11E"
+  },
+  {
+    "event": "JavaOne",
+    "title": "Understanding Prompt Injection - Techniques, Challenges, and Advanced Escalation",
+    "location": "Redwood City (USA)",
+    "date": "17 March 2026",
+    "type": "Talk",
+    "range": "17–19 March 2026"
+  },
+  {
+    "event": "JavaOne",
+    "title": "Keynote: Java Together…The Power of You",
+    "location": "Redwood City (USA)",
+    "date": "17 March 2026",
+    "type": "Keynote",
+    "range": "17–19 March 2026"
+  },
+  {
+    "event": "Devnexus",
+    "title": "The Hidden Security Hazards in Your Java Stack",
+    "location": "Atlanta (USA)",
+    "date": "4 March 2026",
+    "type": "Talk",
+    "range": "4–6 March 2026"
+  },
+  {
+    "event": "AI Sec Eng France",
+    "title": "Breaching LLM-Powered Applications: Overcoming Security and Privacy Challenges",
+    "location": "Paris (France)",
+    "date": "25 February 2026",
+    "type": "Talk"
+  },
+  {
+    "event": "Jfokus",
+    "title": "Understanding Prompt Injection - Techniques, Challenges, and Advanced Escalation",
+    "location": "Stockholm (Sweden)",
+    "date": "2 February 2026",
+    "type": "Talk",
+    "range": "2–4 February 2026"
+  },
+  {
+    "event": "Utrecht Java User Group",
+    "title": "Breaking LLM-powered Applications",
+    "location": "Utrecht (Netherlands)",
+    "date": "10 December 2025",
+    "type": "Talk"
+  },
+  {
+    "event": "JCON at Deutsche Bank BTC",
+    "title": "Stranger Danger: Your Java attack surface just got bigger",
+    "location": "Berlin (Germany)",
+    "date": "26 November 2025",
+    "type": "Talk"
+  },
+  {
+    "event": "DevFest Paris 2025",
+    "title": "Breaching LLM-Powered Applications: Overcoming Security and Privacy Challenges",
+    "location": "Paris (France)",
+    "date": "21 November 2025",
+    "type": "Talk"
+  },
+  {
+    "event": "Devoxx Morocco",
+    "title": "Don't Get Burned! Secure Coding Essentials in Java to protect your application",
+    "location": "Marrakech (Morocco)",
+    "date": "12 November 2025",
+    "type": "Talk",
+    "range": "12–14 November 2025"
+  },
+  {
+    "event": "Devoxx Morocco",
+    "title": "Breaching LLM-Powered Applications: Overcoming Security and Privacy Challenges",
+    "location": "Marrakech (Morocco)",
+    "date": "12 November 2025",
+    "type": "Talk",
+    "range": "12–14 November 2025"
+  },
+  {
+    "event": "J-Fall",
+    "title": "Opening Keynote / Community update",
+    "location": "Ede (Netherlands)",
+    "date": "6 November 2025",
+    "type": "Keynote"
+  },
+  {
+    "event": "J-Fall",
+    "title": "Breaching LLM-Powered Applications: Overcoming Security and Privacy Challenges",
+    "location": "Ede (Netherlands)",
+    "date": "6 November 2025",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=nSgKWQ-apV8"
+  },
+  {
+    "event": "DevFest Nantes",
+    "title": "Breaking AI: Live coding and hacking applications with Generative AI",
+    "location": "Nantes (France)",
+    "date": "16 October 2025",
+    "type": "Talk",
+    "range": "16–17 October 2025"
+  },
+  {
+    "event": "Devoxx Belgium",
+    "title": "Understanding Prompt Injection - Techniques, Challenges, and Advanced Escalation",
+    "location": "Antwerp (Belgium)",
+    "date": "9 October 2025",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=72e_0WxaQl0",
+    "range": "6–10 October 2025",
+    "exact": true
+  },
+  {
+    "event": "Porto Tech Hub",
+    "title": "Securing LLM-Powered Applications: Overcoming Security and Privacy Challenges",
+    "location": "Porto (Portugal)",
+    "date": "7 October 2025",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=JP48KpY4NiM"
+  },
+  {
+    "event": "dev2next",
+    "title": "Don't Just Write Java: Secure It - From Greenfield to Legacy Systems",
+    "location": "Colorado Springs (USA)",
+    "date": "29 September 2025",
+    "type": "Talk",
+    "range": "29 September – 2 October 2025"
+  },
+  {
+    "event": "dev2next",
+    "title": "Securing AI Development: The Busy Java Developer's Playbook",
+    "location": "Colorado Springs (USA)",
+    "date": "29 September 2025",
+    "type": "Talk",
+    "range": "29 September – 2 October 2025"
+  },
+  {
+    "event": "AI4DEVS Amsterdam",
+    "title": "Breaching LLM powered applications",
+    "location": "Amsterdam (Netherlands)",
+    "date": "19 September 2025",
+    "type": "Talk"
+  },
+  {
+    "event": "ING Backend Summit 2025",
+    "title": "Breaching LLM-Powered Applications: Overcoming Security and Privacy Challenges",
+    "location": "Amsterdam (Netherlands)",
+    "date": "17 September 2025",
+    "type": "Talk"
+  },
+  {
+    "event": "JavaZone 2025",
+    "title": "Securing LLM-Powered Applications: Overcoming Security and Privacy Challenges",
+    "location": "Lillestrøm (Norway)",
+    "date": "2 September 2025",
+    "type": "Talk",
+    "range": "2–4 September 2025"
+  },
+  {
+    "event": "BEJUG August meetup 2025",
+    "title": "Breaching LLM-powered application",
+    "location": "Hasselt (Belgium)",
+    "date": "28 August 2025",
+    "type": "Talk"
+  },
+  {
+    "event": "DevBCN",
+    "title": "Don't Get Burned! Secure Coding Essentials in Java to protect your application",
+    "location": "Barcelona (Spain)",
+    "date": "9 July 2025",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=wevvEexLAUw",
+    "range": "9–10 July 2025"
+  },
+  {
+    "event": "Sunny Tech",
+    "title": "Keynote: Breaching LLM-powered applications",
+    "location": "Montpellier (France)",
+    "date": "26 June 2025",
+    "type": "Keynote",
+    "range": "26–27 June 2025"
+  },
+  {
+    "event": "InfoSupport open ISKA",
+    "title": "Securing AI: How do you keep your LLM applications secure?",
+    "location": "Veenendaal (Netherlands)",
+    "date": "18 June 2025",
+    "type": "Talk"
+  },
+  {
+    "event": "DevSum 2025",
+    "title": "Cracking the Code: AI Hallucinations and Live Hacking",
+    "location": "Stockholm (Sweden)",
+    "date": "12 June 2025",
+    "type": "Talk",
+    "range": "12–13 June 2025"
+  },
+  {
+    "event": "DevSum 2025",
+    "title": "Security Panel",
+    "location": "Stockholm (Sweden)",
+    "date": "12 June 2025",
+    "type": "Panel",
+    "range": "12–13 June 2025"
+  },
+  {
+    "event": "J-Spring",
+    "title": "Opening keynote / community update",
+    "location": "Utrecht (Netherlands)",
+    "date": "5 June 2025",
+    "type": "Keynote"
+  },
+  {
+    "event": "JCON EUROPE",
+    "title": "Securing LLM-Powered Applications: Overcoming Security and Privacy Challenges",
+    "location": "Cologne (Germany)",
+    "date": "12 May 2025",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=bLX9IChLWSc",
+    "range": "12–15 May 2025"
+  },
+  {
+    "event": "Devoxx UK",
+    "title": "Securing LLM-Powered Applications: Overcoming Security and Privacy Challenges",
+    "location": "London (United Kingdom)",
+    "date": "7 May 2025",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=WYSs_D78SQU",
+    "range": "7–9 May 2025"
+  },
+  {
+    "event": "Devoxx France",
+    "title": "Securing LLM-Powered Applications: Overcoming Security and Privacy Challenges",
+    "location": "Paris (France)",
+    "date": "16 April 2025",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=JbRyQ0wOeOs",
+    "range": "16–18 April 2025"
+  },
+  {
+    "event": "Backbase AJUG",
+    "title": "Breaking AI: Live Coding and Hacking Applications with Generative AI",
+    "location": "Amsterdam (Netherlands)",
+    "date": "15 April 2025",
+    "type": "Talk"
+  },
+  {
+    "event": "Voxxed Days Amsterdam",
+    "title": "Breaching LLM-Powered Applications: Overcoming Security and Privacy Challenges",
+    "location": "Amsterdam (Netherlands)",
+    "date": "3 April 2025",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=t3VlvpyvdEg"
+  },
+  {
+    "event": "Java Land",
+    "title": "Deserialization Exploits",
+    "location": "Nürburg (Germany)",
+    "date": "1 April 2025",
+    "type": "Talk",
+    "range": "1–3 April 2025"
+  },
+  {
+    "event": "VoxxedDays Zurich",
+    "title": "Breaking AI: Live coding and hacking applications with Generative AI",
+    "location": "Zurich (Switzerland)",
+    "date": "25 March 2025",
+    "type": "Talk"
+  },
+  {
+    "event": "JavaOne",
+    "title": "Breaking AI: Live coding and hacking applications with Generative AI",
+    "location": "San Francisco (USA)",
+    "date": "17 March 2025",
+    "type": "Talk",
+    "range": "17–20 March 2025"
+  },
+  {
+    "event": "DevNexus 2025",
+    "title": "Securing LLM-powered Applications",
+    "location": "Atlanta (USA)",
+    "date": "4 March 2025",
+    "type": "Talk",
+    "range": "4–6 March 2025"
+  },
+  {
+    "event": "Jfokus 2025",
+    "title": "Securing LLM-Powered Applications: Overcoming Security and Privacy Challenges",
+    "location": "Stockholm (Sweden)",
+    "date": "3 February 2025",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=3O0Erl8BhE8",
+    "range": "3–5 February 2025"
+  },
+  {
+    "event": "Utrecht JUG",
+    "title": "Cracking the Code: AI Hallucinations and Live Hacking",
+    "location": "Utrecht (Netherlands)",
+    "date": "23 January 2025",
+    "type": "Talk"
+  },
+  {
+    "event": "VoxxedDays CERN",
+    "title": "Don't Get Burned! Secure Coding Essentials in Java to protect your application",
+    "location": "Geneva (Switzerland)",
+    "date": "15 January 2025",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=mHTzDdp6L0U"
+  },
+  {
+    "event": "J-Fall 2024",
+    "title": "Cracking the Code: AI Hallucinations and Live Hacking",
+    "location": "Netherlands",
+    "date": "7 November 2024",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=qAqgkFPIEEw"
+  },
+  {
+    "event": "BaselOne 2024",
+    "title": "Deserialization exploits in Java: Why should I care?",
+    "location": "Switzerland",
+    "date": "17 October 2024",
+    "type": "Talk"
+  },
+  {
+    "event": "Devoxx Belgium 2024",
+    "title": "Securing LLM-Powered Applications: Overcoming Security and Privacy Challenges",
+    "location": "Belgium",
+    "date": "10 October 2024",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=nruQ2MTYF6s"
+  },
+  {
+    "event": "Devoxx Belgium 2024",
+    "title": "Breaking AI: Live coding and hacking applications with Generative AI",
+    "location": "Belgium",
+    "date": "10 October 2024",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=5O6TQ81wcvA"
+  },
+  {
+    "event": "Dev2Next",
+    "title": "Security Warning: Your Java Attack Surface Just Got Bigger",
+    "location": "Colorado (USA)",
+    "date": "9 October 2024",
+    "type": "Talk"
+  },
+  {
+    "event": "DevTalks Cluj-Napoca",
+    "title": "Deserialization exploits in Java: Why should I care?",
+    "location": "Romania",
+    "date": "26 September 2024",
+    "type": "Talk"
+  },
+  {
+    "event": "JavaZone 2024",
+    "title": "Secure Your Java: AI Hallucinations Demystified",
+    "location": "Norway",
+    "date": "4 September 2024",
+    "type": "Talk"
+  },
+  {
+    "event": "Developer Week",
+    "title": "Deserialization exploits in Java: Why should I care?",
+    "location": "Germany",
+    "date": "2 July 2024",
+    "type": "Talk"
+  },
+  {
+    "event": "JNation",
+    "title": "Don't Get Burned! Secure Coding Essentials to protect your application",
+    "location": "Portugal",
+    "date": "4 June 2024",
+    "type": "Talk"
+  },
+  {
+    "event": "DevTalks Bucharest",
+    "title": "Strange Danger: Your Java Attack Surface Just Got Bigger",
+    "location": "Romania",
+    "date": "29 May 2024",
+    "type": "Talk"
+  },
+  {
+    "event": "DevSum 2024",
+    "title": "Don't Get Burned! Secure Coding Essentials to protect your application",
+    "location": "Sweden",
+    "date": "16 May 2024",
+    "type": "Talk"
+  },
+  {
+    "event": "Devoxx UK 2024",
+    "title": "Breaking AI: Live coding and hacking applications with Generative AI",
+    "location": "United Kingdom",
+    "date": "9 May 2024",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=w6Ye4hQQCDA"
+  },
+  {
+    "event": "Devoxx UK 2024",
+    "title": "Don't Get Burned! Secure Coding Essentials to protect your application",
+    "location": "United Kingdom",
+    "date": "9 May 2024",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=qJsRzVJ8vxk"
+  },
+  {
+    "event": "DevNexus 2024",
+    "title": "Don't Get Burned! Secure Coding Essentials to protect your application",
+    "location": "United States",
+    "date": "29 March 2024",
+    "type": "Talk"
+  },
+  {
+    "event": "VoxxedDays Bucharest 2024",
+    "title": "Mastering the AI Shift: Adaptive Strategies for Software Evolution",
+    "location": "Romania",
+    "date": "28 March 2024",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=OTcNjWA0RZM"
+  },
+  {
+    "event": "VoxxedDays Bucharest 2024",
+    "title": "Securing Your Java Containers by Breaking In",
+    "location": "Romania",
+    "date": "28 March 2024",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=JKuc3tdzfUM"
+  },
+  {
+    "event": "Devworld 2024",
+    "title": "Stranger Danger: Your Attack Surface Just Got Bigger",
+    "location": "Netherlands",
+    "date": "1 March 2024",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=2pzZrGyaKyE"
+  },
+  {
+    "event": "State Of Open Con",
+    "title": "Live hacking your web app: exploiting your open source dependencies",
+    "location": "United Kingdom",
+    "date": "7 February 2024",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=lLZ7UutvArY"
+  },
+  {
+    "event": "J-Fall 2023",
+    "title": "NLJUG Update",
+    "location": "Netherlands",
+    "date": "9 November 2023",
+    "type": "Talk"
+  },
+  {
+    "event": "Porto Tech Hub",
+    "title": "Empowering Developers to Embrace Security",
+    "location": "Portugal",
+    "date": "27 October 2023",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=0eRpDNz3fF4"
+  },
+  {
+    "event": "VoxxedDays Cluj-Napoca",
+    "title": "PANEL - Unleashing the Future: The Impact of Gen AI on Development Productivity",
+    "location": "Romania",
+    "date": "12 October 2023",
+    "type": "Panel",
+    "video": "https://www.youtube.com/watch?v=tg_Wy4J46dQ"
+  },
+  {
+    "event": "VoxxedDays Cluj-Napoca",
+    "title": "Stranger Danger: Your Java Attack Surface Just Got Bigger",
+    "location": "Romania",
+    "date": "11 October 2023",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=KtU2S5ReUhA"
+  },
+  {
+    "event": "Devoxx BE 2023",
+    "title": "Securing Your Java Containers by Breaking In",
+    "location": "Belgium",
+    "date": "4 October 2023",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=O33z-CWVNpA"
+  },
+  {
+    "event": "Tweakers Developer Summit",
+    "title": "Stranger Danger: Your Application Attack Surface Just Got Bigger",
+    "location": "Netherlands",
+    "date": "13 September 2023",
+    "type": "Talk"
+  },
+  {
+    "event": "JavaZone 2023",
+    "title": "Don't Get Burned! Secure Coding Essentials in Java to protect your application",
+    "location": "Norway",
+    "date": "6 August 2023",
+    "type": "Talk"
+  },
+  {
+    "event": "DevBCN",
+    "title": "Deserialization exploits in Java: why should I care?",
+    "location": "Spain",
+    "date": "3 July 2023",
+    "type": "Talk"
+  },
+  {
+    "event": "JNation 2023",
+    "title": "[Workshop] Hands-on Java Security Workshop: How safe is your application?",
+    "location": "Portugal",
+    "date": "7 June 2023",
+    "type": "Workshop"
+  },
+  {
+    "event": "JNation 2023",
+    "title": "Empowering Developers to Embrace Security",
+    "location": "Portugal",
+    "date": "6 June 2023",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=whKeBqOsCUY"
+  },
+  {
+    "event": "Devoxx PL 2023",
+    "title": "Deserialization exploits in Java: why should I care?",
+    "location": "Poland",
+    "date": "31 May 2023",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=Q8VE8vi23fc"
+  },
+  {
+    "event": "Teqnation",
+    "title": "Empowering Developers to Embrace Security",
+    "location": "Netherlands",
+    "date": "17 May 2023",
+    "type": "Talk"
+  },
+  {
+    "event": "Devoxx UK 2023",
+    "title": "[Lab] Secure Coding Lab: Building Secure Java Applications",
+    "location": "United Kingdom",
+    "date": "11 May 2023",
+    "type": "Lab"
+  },
+  {
+    "event": "Devoxx UK 2023",
+    "title": "Securing Your Java Containers by Breaking In",
+    "location": "United Kingdom",
+    "date": "10 May 2023",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=d4Xfnc-v8S8"
+  },
+  {
+    "event": "Devoxx UK 2023",
+    "title": "Building a Secure CI/CD Pipeline with GitHub Actions and Snyk for Java Applications",
+    "location": "United Kingdom",
+    "date": "10 May 2023",
+    "type": "Talk"
+  },
+  {
+    "event": "DevNexus 2023",
+    "title": "Empowering Developers to Embrace Security",
+    "location": "United States",
+    "date": "5 April 2023",
+    "type": "Talk"
+  },
+  {
+    "event": "VoxxedDays Bucharest 2023",
+    "title": "Stranger Danger: Your Java Attack Surface Just Got Bigger",
+    "location": "Romania",
+    "date": "23 March 2023",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=1xzjOGnFnM8"
+  },
+  {
+    "event": "VoxxedDays Bucharest 2023",
+    "title": "[Workshop] Java Security: How safe is your application?",
+    "location": "Romania",
+    "date": "22 March 2023",
+    "type": "Workshop"
+  },
+  {
+    "event": "DevOpsDays TLV 2022",
+    "title": "Empowering Developers to Embrace Security",
+    "location": "Israel",
+    "date": "15 December 2022",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=yseIVvc4qSc"
+  },
+  {
+    "event": "J-Fall 2022",
+    "title": "Opening keynote - Welcome to J-Fall",
+    "location": "Netherlands",
+    "date": "3 November 2022",
+    "type": "Keynote",
+    "video": "https://www.youtube.com/watch?v=A_nTk_vzyMw"
+  },
+  {
+    "event": "JavaOne 2022",
+    "title": "Deserialization exploits in Java: why should I care?",
+    "location": "United States",
+    "date": "19 October 2022",
+    "type": "Talk"
+  },
+  {
+    "event": "Devoxx BE 2022",
+    "title": "Deserialization exploits in Java: why should I care?",
+    "location": "Belgium",
+    "date": "13 October 2022",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=WWsN9Y5OtZQ"
+  },
+  {
+    "event": "Devoxx MA 2022",
+    "title": "Deserialization exploits in Java: why should I care?",
+    "location": "Morocco",
+    "date": "6 October 2022",
+    "type": "Talk"
+  },
+  {
+    "event": "Devoxx MA 2022",
+    "title": "Stranger Danger: Securing Your Java Containers by Breaking In",
+    "location": "Morocco",
+    "date": "6 October 2022",
+    "type": "Talk"
+  },
+  {
+    "event": "Devoxx MA 2022",
+    "title": "Demystifying Security for Java Developers - the basics",
+    "location": "Morocco",
+    "date": "4 October 2022",
+    "type": "Talk"
+  },
+  {
+    "event": "JConf.dev 2022",
+    "title": "5 Tips to Create Secure Docker Containers for Java Developers",
+    "location": "Germany",
+    "date": "28 September 2022",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=Aege5qF-zAo"
+  },
+  {
+    "event": "JavaZone 2022",
+    "title": "Deserialization exploits in Java: why should I care?",
+    "location": "Norway",
+    "date": "8 September 2022",
+    "type": "Talk"
+  },
+  {
+    "event": "KCDC 2022",
+    "title": "Deserialization exploits in Java: why should I care?",
+    "location": "United States",
+    "date": "9 August 2022",
+    "type": "Talk"
+  },
+  {
+    "event": "Fort X",
+    "title": "Empowering Developers to Embrace Security",
+    "location": "Netherlands",
+    "date": "30 July 2022",
+    "type": "Talk"
+  },
+  {
+    "event": "JBCNConf 2022",
+    "title": "Stranger Danger: Your Java Attack Surface Just Got Bigger",
+    "location": "Spain",
+    "date": "18 July 2022",
+    "type": "Talk"
+  },
+  {
+    "event": "Devoxx Poland 2022",
+    "title": "Security Warning: Your Java Attack Surface Just Got Bigger",
+    "location": "Poland",
+    "date": "23 June 2022",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=v9fcZla0gBM"
+  },
+  {
+    "event": "GOTO Amsterdam 2022",
+    "title": "Live Hacking: Breaking into Your Web App",
+    "location": "Netherlands",
+    "date": "13 June 2022",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=teLsZFZZ1Z0"
+  },
+  {
+    "event": "DevSum 2022",
+    "title": "Empowering Developers to Embrace Security",
+    "location": "Sweden",
+    "date": "19 May 2022",
+    "type": "Talk"
+  },
+  {
+    "event": "Devoxx UK 2022",
+    "title": "Deserialization exploits in Java: why should I care?",
+    "location": "United Kingdom",
+    "date": "12 May 2022",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=zHZv2L9hDis"
+  },
+  {
+    "event": "Devoxx UK 2022",
+    "title": "Security Warning: Your Java Attack Surface Just Got Bigger",
+    "location": "United Kingdom",
+    "date": "10 May 2022",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=yQeGPqbliqQ"
+  },
+  {
+    "event": "Devoxx UK 2022",
+    "title": "[Lab] Log4j mini lab",
+    "location": "United Kingdom",
+    "date": "10 May 2022",
+    "type": "Lab"
+  },
+  {
+    "event": "Jfokus 2022",
+    "title": "Stranger Danger: Securing Your Java Containers by Breaking In",
+    "location": "Sweden",
+    "date": "4 May 2022",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=cSHI5OtCUt8"
+  },
+  {
+    "event": "Jfokus 2022",
+    "title": "[Workshop] Java application security the hard way",
+    "location": "Sweden",
+    "date": "2 May 2022",
+    "type": "Workshop"
+  },
+  {
+    "event": "Supply Chain Security Summit",
+    "title": "Learn how Ohpen, a Dutch fintech, adopted a dev-friendly security tool for their supply chain cyber security",
+    "location": "Netherlands",
+    "date": "29 April 2022",
+    "type": "Talk"
+  },
+  {
+    "event": "DevNexus 2022",
+    "title": "Stranger Danger: Your Java Attack Surface Just Got Bigger",
+    "location": "United States",
+    "date": "13 April 2022",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=hcNl6G5wTOo"
+  },
+  {
+    "event": "DevNexus 2022",
+    "title": "[Workshop] Java Security Jumpstart",
+    "location": "United States",
+    "date": "12 April 2022",
+    "type": "Workshop"
+  },
+  {
+    "event": "FOSDEM 2022",
+    "title": "Security Warning: Your Java Attack Surface Just Got Bigger",
+    "location": "Online",
+    "date": "5 February 2022",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=YXJyZ4tIE6Y"
+  },
+  {
+    "event": "JavaZone 2021",
+    "title": "5 Tips to Create Secure Docker Containers for Java Developers",
+    "location": "Online",
+    "date": "9 December 2021",
+    "type": "Talk"
+  },
+  {
+    "event": "TDC Future 2021",
+    "title": "Live hacking: Breaking into your Java web app",
+    "location": "Online",
+    "date": "2 December 2021",
+    "type": "Talk"
+  },
+  {
+    "event": "Cyber Security Experience 2021",
+    "title": "Empowering Developers To Embrace Security",
+    "location": "Netherlands",
+    "date": "25 November 2021",
+    "type": "Talk"
+  },
+  {
+    "event": "DevSecCon Lightning 2021",
+    "title": "Know thy neighbours: dependency management done right",
+    "location": "Online",
+    "date": "18 November 2021",
+    "type": "Talk"
+  },
+  {
+    "event": "JavaDays 2021",
+    "title": "Stranger Danger: Breaking into your Java web app",
+    "location": "Czech Republic",
+    "date": "10 November 2021",
+    "type": "Talk"
+  },
+  {
+    "event": "J-Fall 2021",
+    "title": "Deserialization exploits in Java: why should I care?",
+    "location": "Netherlands",
+    "date": "4 November 2021",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=CCbwdjhntfM"
+  },
+  {
+    "event": "Devoxx UK 2021",
+    "title": "10 Java Security Best Practices they didn't teach you in School",
+    "location": "United Kingdom",
+    "date": "1 November 2021",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=AUtUzhVfnVM"
+  },
+  {
+    "event": "JDD 2021",
+    "title": "Live hacking: Breaking into your Java web app",
+    "location": "Poland",
+    "date": "11 October 2021",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=wFvG_X2ZLcQ"
+  },
+  {
+    "event": "JAX London 2021",
+    "title": "Live hacking: Breaking into your Java web app",
+    "location": "United Kingdom",
+    "date": "6 October 2021",
+    "type": "Talk"
+  },
+  {
+    "event": "Open Source Drive In Conference 2021",
+    "title": "Dangerous Software Dependencies in Mission Critical Software",
+    "location": "Netherlands",
+    "date": "28 September 2021",
+    "type": "Talk"
+  },
+  {
+    "event": "FIC 2021",
+    "title": "Empowering Developers to Embrace Security",
+    "location": "France",
+    "date": "9 September 2021",
+    "type": "Talk"
+  },
+  {
+    "event": "Devoxx Poland 2021",
+    "title": "10 Java Security Best Practices they didn't teach you in School",
+    "location": "Poland",
+    "date": "26 August 2021",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=6kOjLP8tbL4"
+  },
+  {
+    "event": "Devoxx Poland 2021",
+    "title": "Securing Containers by Breaking in",
+    "location": "Poland",
+    "date": "26 August 2021",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=htFlZC6kvUc"
+  },
+  {
+    "event": "Kubernetes Community Days UK 2021",
+    "title": "[Workshop] Securing your apps with Snyk",
+    "location": "United Kingdom",
+    "date": "17 August 2021",
+    "type": "Workshop"
+  },
+  {
+    "event": "JavaDay Istanbul 2021",
+    "title": "Java Security Practices They Didn't Teach You In School",
+    "location": "Turkey",
+    "date": "26 May 2021",
+    "type": "Talk"
+  },
+  {
+    "event": "Open Value Meetup 2021",
+    "title": "5 Tips to Create Secure Docker Containers for Java Developers",
+    "location": "Netherlands",
+    "date": "25 May 2021",
+    "type": "Talk"
+  },
+  {
+    "event": "FOSDEM 2021",
+    "title": "5 Tips to Create Secure Docker Containers for Java Developers",
+    "location": "Online",
+    "date": "7 May 2021",
+    "type": "Talk"
+  },
+  {
+    "event": "Conf42 Enterprise Software 2021",
+    "title": "Live hacking: Breaking into your Java web app",
+    "location": "Online",
+    "date": "5 May 2021",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=xriZuPVyTZg"
+  },
+  {
+    "event": "DevNexus 2021",
+    "title": "Securing Containers by Breaking In",
+    "location": "Online",
+    "date": "17 February 2021",
+    "type": "Talk",
+    "video": "https://www.youtube.com/watch?v=IZt9Xf0qGUM"
+  }
+]

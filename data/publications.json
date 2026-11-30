@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Log4Shell: het grootste Java security probleem in jaren, wat hebben we geleerd? (Dutch)",
+    "venue": "NLJUG Javamagazine 02 2022",
+    "date": "April 2022",
+    "url": "https://nljug.org/wp-content/uploads/2022/07/JAM02.pdf"
+  },
+  {
+    "title": "Een kijkje in 'the Life of Brian' (Interview, Dutch)",
+    "venue": "NLJUG Javamagazine 04 2021",
+    "date": "December 2021",
+    "url": "https://nljug.org/wp-content/uploads/2021/12/JAM04.pdf"
+  },
+  {
+    "title": "97 Things Every Java Programmer Should Know - Chapter 75: Take Good Care of Your Dependencies",
+    "venue": "O'Reilly Media",
+    "date": "May 2020",
+    "url": "https://www.oreilly.com/library/view/97-things-every-java-programmer-should-know/9781491952689/"
+  },
+  {
+    "title": "Optional....what else?! (Dutch)",
+    "venue": "NLJUG Javamagazine 02 2018",
+    "date": "April 2018",
+    "url": "https://nljug.org/wp-content/uploads/2018/12/Java_02-2018.pdf"
+  },
+  {
+    "title": "Plagiarism Detection for Haskell with Holmes",
+    "venue": "CSERC 13",
+    "date": "April 2013",
+    "url": "https://dl.acm.org/citation.cfm?id=2541917.2541919"
+  },
+  {
+    "title": "HOLMES: Hunting for Haskell Frauds (Master Thesis)",
+    "venue": "Utrecht University",
+    "date": "February 2010",
+    "url": "http://www.staff.science.uu.nl/~hage0101/downloads/brianvermeer-msc.pdf"
+  }
+]

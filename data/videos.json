@@ -1,0 +1,200 @@
+[
+  {
+    "title": "MCP & Agent Skills Security: How Agents Get Hacked",
+    "date": "18 November 2026",
+    "type": "Webinar",
+    "thumbnail": "https://img.youtube.com/vi/EijreHWhQ8E/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=EijreHWhQ8E",
+    "featured": true
+  },
+  {
+    "title": "Is your AI writing code with security holes you can't see? (CyberJAR)",
+    "date": "12 June 2026",
+    "type": "Interview",
+    "thumbnail": "https://img.youtube.com/vi/ZNQuc4c0HrM/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=ZNQuc4c0HrM"
+  },
+  {
+    "title": "Securing agentic AI systems and LLM-powered code generation (AI Native Dev, JCON 2026)",
+    "date": "21 April 2026",
+    "type": "Interview",
+    "thumbnail": "https://img.youtube.com/vi/xCrewp8TOko/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=xCrewp8TOko"
+  },
+  {
+    "title": "I Tried 5 Prompt Injection Attacks (Here's What Happened)",
+    "date": "13 April 2026",
+    "type": "Demo",
+    "thumbnail": "https://img.youtube.com/vi/satkgjltgo0/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=satkgjltgo0",
+    "featured": true
+  },
+  {
+    "title": "We Scanned 3,984 Skills: 1 in 8 Can Hack Your Machine (AI Native Dev)",
+    "date": "18 March 2026",
+    "type": "Interview",
+    "thumbnail": "https://img.youtube.com/vi/uR6bHmFpPfM/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=uR6bHmFpPfM"
+  },
+  {
+    "title": "How to Add MCP Servers to JetBrains",
+    "date": "15 December 2025",
+    "type": "Tutorial",
+    "thumbnail": "https://img.youtube.com/vi/lqLhq7F41jk/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=lqLhq7F41jk"
+  },
+  {
+    "title": "Inside the Porto Tech Hub Conference 2025: Interview with Brian Vermeer",
+    "date": "16 October 2025",
+    "type": "Interview",
+    "thumbnail": "https://img.youtube.com/vi/6JbFdFbsHRk/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=6JbFdFbsHRk"
+  },
+  {
+    "title": "#VerboseMode at Dev2Next 2025: Securing your existing and legacy applications",
+    "date": "2 October 2025",
+    "type": "Interview",
+    "thumbnail": "https://img.youtube.com/vi/Jp2oTn4ViL0/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=Jp2oTn4ViL0"
+  },
+  {
+    "title": "AI Chat Memory Manipulation",
+    "date": "18 August 2025",
+    "type": "Demo",
+    "thumbnail": "https://img.youtube.com/vi/P2oI6gd0mlo/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=P2oI6gd0mlo",
+    "featured": true
+  },
+  {
+    "title": "From Java Developer to Developer Advocate: Security, Communication, Mentorship, and Community (Java Challengers #23)",
+    "date": "10 August 2025",
+    "type": "Podcast",
+    "thumbnail": "https://img.youtube.com/vi/LKVFAyB2FJQ/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=LKVFAyB2FJQ"
+  },
+  {
+    "title": "Devoxx UK 2025 Speaker Interview",
+    "date": "23 May 2025",
+    "type": "Interview",
+    "thumbnail": "https://img.youtube.com/vi/Xjd9FlGXWbM/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=Xjd9FlGXWbM"
+  },
+  {
+    "title": "Foojay at JCON 2025",
+    "date": "13 May 2025",
+    "type": "Interview",
+    "thumbnail": "https://img.youtube.com/vi/qg7_BV93G_Q/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=qg7_BV93G_Q"
+  },
+  {
+    "title": "How Java Developers Can Secure Their Code (Foojay Podcast #58)",
+    "date": "27 September 2024",
+    "type": "Podcast",
+    "thumbnail": "https://img.youtube.com/vi/sRVcqILDuSo/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=sRVcqILDuSo"
+  },
+  {
+    "title": "Verandert DevSecOps de rol van de softwareontwikkelaar? (De Nederlandse Kubernetes Podcast #57)",
+    "date": "18 June 2024",
+    "type": "Podcast",
+    "thumbnail": "https://img.youtube.com/vi/HfbkyzGDn0o/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=HfbkyzGDn0o"
+  },
+  {
+    "title": "Brian Vermeer at JNation 2024",
+    "date": "4 June 2024",
+    "type": "Interview",
+    "thumbnail": "https://img.youtube.com/vi/OOzqdosJyeY/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=OOzqdosJyeY"
+  },
+  {
+    "title": "Porto Tech Hub Interviews (Part I)",
+    "date": "24 November 2023",
+    "type": "Interview",
+    "thumbnail": "https://img.youtube.com/vi/NJpp8AxgcKE/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=NJpp8AxgcKE"
+  },
+  {
+    "title": "Foojay at J-Fall 2023",
+    "date": "8 November 2023",
+    "type": "Interview",
+    "thumbnail": "https://img.youtube.com/vi/7VKPZ_eefN0/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=7VKPZ_eefN0"
+  },
+  {
+    "title": "Hacktoberfest Interview with Brian Vermeer",
+    "date": "27 October 2023",
+    "type": "Interview",
+    "thumbnail": "https://img.youtube.com/vi/rJ8tnWEdLRA/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=rJ8tnWEdLRA"
+  },
+  {
+    "title": "DevOps Speakeasy with Brian Vermeer (JFrog)",
+    "date": "13 April 2023",
+    "type": "Interview",
+    "thumbnail": "https://img.youtube.com/vi/DzybY1PBczE/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=DzybY1PBczE"
+  },
+  {
+    "title": "Brian Vermeer at JavaOne on Keeping the Community Thriving (Duke's Corner)",
+    "date": "8 December 2022",
+    "type": "Podcast",
+    "thumbnail": "https://img.youtube.com/vi/Jlk6Dq9dB2c/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=Jlk6Dq9dB2c"
+  },
+  {
+    "title": "The Software Developer Community (Beyond Coding #22 with Patrick Akil)",
+    "date": "12 October 2021",
+    "type": "Podcast",
+    "thumbnail": "https://img.youtube.com/vi/GfKkWPEmRT0/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=GfKkWPEmRT0"
+  },
+  {
+    "title": "The Simplest way to Secure your Java Maven Project",
+    "date": "29 July 2021",
+    "type": "Tutorial",
+    "thumbnail": "https://img.youtube.com/vi/hE9G7hSsI7Y/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=hE9G7hSsI7Y"
+  },
+  {
+    "title": "Fixing Security Flaws in Spring Boot Applications with IntelliJ IDEA and Snyk",
+    "date": "16 June 2021",
+    "type": "Livestream",
+    "thumbnail": "https://img.youtube.com/vi/ZyfXGgZo2Ps/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=ZyfXGgZo2Ps"
+  },
+  {
+    "title": "Secure Coding with IntelliJ",
+    "date": "15 April 2021",
+    "type": "Tutorial",
+    "thumbnail": "https://img.youtube.com/vi/xB9vJ9vhOsg/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=xB9vJ9vhOsg"
+  },
+  {
+    "title": "Brian Vermeer gets Zoom bombed by Java champions",
+    "date": "25 February 2021",
+    "type": "Meetup",
+    "thumbnail": "https://img.youtube.com/vi/8F_iBFxq7LY/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=8F_iBFxq7LY"
+  },
+  {
+    "title": "What Developers Say About IntelliJ IDEA",
+    "date": "21 February 2021",
+    "thumbnail": "https://img.youtube.com/vi/kNKepvbdeEM/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=kNKepvbdeEM"
+  },
+  {
+    "title": "Java XML Security: How to prevent External Entity (XXE) Injection attacks",
+    "date": "12 January 2021",
+    "type": "Tutorial",
+    "thumbnail": "https://img.youtube.com/vi/2fLPIWK5W7k/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=2fLPIWK5W7k"
+  },
+  {
+    "title": "JHipster security scanning with Snyk",
+    "date": "28 October 2020",
+    "type": "Tutorial",
+    "thumbnail": "https://img.youtube.com/vi/ewHl9i7RrDg/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=ewHl9i7RrDg"
+  }
+]
